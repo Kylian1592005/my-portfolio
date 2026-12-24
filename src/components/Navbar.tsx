@@ -34,7 +34,7 @@ export default function Navbar() {
           </div>
           <a href="#home" className="btn btn-ghost text-xl font-extrabold tracking-tight gap-2">
             <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-content text-sm font-black">
-              N
+              NH
             </span>
             <span>NMH</span>
           </a>
