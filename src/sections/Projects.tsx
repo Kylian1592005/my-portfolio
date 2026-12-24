@@ -1,4 +1,3 @@
-
 import cinebookImage from "../assets/cinebook.png";
 import weatherImage from "../assets/weather-dashboard.png";
 import aurashopImage from "../assets/aurashop.png";
@@ -13,12 +12,15 @@ const projects = [
     technologies: [
       "React",
       "TypeScript",
+      "Tailwind CSS",
+      "daisyUI",
       "Express.js",
       "TMDB API",
-      "Tailwind CSS",
+      "TanStack Query",
+      "Axios",
+      "React Router",
     ],
     github: "https://github.com/Kylian1592005/cinebook",
-    featured: true,
   },
   {
     title: "Weather Dashboard",
@@ -26,9 +28,8 @@ const projects = [
     description:
       "A weather dashboard that lets users search for cities, check current weather conditions, save favorite cities, and view forecasts.",
     image: weatherImage,
-    technologies: ["React", "JavaScript", "API Integration"],
-    github: "",
-    featured: false,
+    technologies: ["React", "JavaScript", "Weather API", "API Integration"],
+    github: "https://github.com/Kylian1592005/weather-dashboard",
   },
   {
     title: "AuraShop",
@@ -36,10 +37,14 @@ const projects = [
     description:
       "An online shopping application featuring product browsing, category filtering, search functionality, and a shopping cart.",
     image: aurashopImage,
-    technologies: ["React", "JavaScript", "Tailwind CSS"],
-    github:
-      "https://github.com/Kylian1592005/AuraShop-E-Commerce-Store",
-    featured: false,
+    technologies: [
+      "React",
+      "JavaScript",
+      "React Router",
+      "Axios",
+      "Tailwind CSS",
+    ],
+    github: "https://github.com/Kylian1592005/AuraShop-E-Commerce-Store",
   },
 ];
 
@@ -63,8 +68,8 @@ export default function Projects() {
           </h2>
 
           <p className="mx-auto mt-4 max-w-2xl text-base-content/60">
-            A collection of projects I've built while learning and
-            improving my frontend development skills.
+            A collection of projects I've built while learning and improving my
+            frontend development skills.
           </p>
         </div>
 
@@ -73,16 +78,14 @@ export default function Projects() {
           {projects.map((project, index) => (
             <article
               key={project.title}
-              className={`group overflow-hidden rounded-2xl border border-base-content/10 bg-base-200/70 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-primary/40 ${
-                project.featured ? "lg:col-span-2" : ""
-              }`}
+              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-base-content/10 bg-base-200/70 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-primary/40"
             >
               {/* Project Image */}
               <div className="relative aspect-video overflow-hidden bg-base-300">
                 <img
                   src={project.image}
                   alt={`${project.title} screenshot`}
-                  className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                 />
 
                 <div className="absolute left-4 top-4 rounded-lg border border-base-content/10 bg-base-100/90 px-3 py-1 text-xs font-mono text-primary backdrop-blur">
@@ -91,14 +94,12 @@ export default function Projects() {
               </div>
 
               {/* Project Information */}
-              <div className="p-6">
+              <div className="flex flex-1 flex-col p-6">
                 <p className="mb-2 text-xs font-medium uppercase tracking-wider text-primary">
                   {project.category}
                 </p>
 
-                <h3 className="text-xl font-bold">
-                  {project.title}
-                </h3>
+                <h3 className="text-xl font-bold">{project.title}</h3>
 
                 <p className="mt-3 text-sm leading-relaxed text-base-content/65">
                   {project.description}
@@ -117,8 +118,8 @@ export default function Projects() {
                 </div>
 
                 {/* Project Links */}
-                <div className="mt-6 flex items-center gap-4 border-t border-base-content/10 pt-5">
-                  {project.github && (
+                {project.github && (
+                  <div className="mt-auto flex items-center gap-4 border-t border-base-content/10 pt-5">
                     <a
                       href={project.github}
                       target="_blank"
@@ -127,8 +128,8 @@ export default function Projects() {
                     >
                       GitHub ↗
                     </a>
-                  )}
-                </div>
+                  </div>
+                )}
               </div>
             </article>
           ))}
