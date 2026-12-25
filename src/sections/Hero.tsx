@@ -1,3 +1,5 @@
+import { Download } from "lucide-react";
+
 export default function Hero() {
   return (
     <section
@@ -54,6 +56,15 @@ export default function Hero() {
               className="btn btn-outline border-base-content/20 hover:border-base-content/50 rounded-xl px-6"
             >
               GitHub ↗
+            </a>
+
+            <a
+              href="/resume.pdf"
+              download="resume.pdf"
+              className="btn btn-outline border-base-content/20 hover:border-base-content/50 rounded-xl px-6"
+            >
+              <Download size={16} aria-hidden="true" />
+              Download Resume
             </a>
           </div>
 

@@ -1,3 +1,5 @@
+import { Download } from "lucide-react";
+
 export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-base-content/10 bg-base-100/75 backdrop-blur-md">
@@ -53,11 +55,11 @@ export default function Navbar() {
         <div className="navbar-end">
           <a
             href="/resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-primary btn-sm rounded-lg px-4 shadow-md shadow-primary/20"
+            download="resume.pdf"
+            className="btn btn-primary btn-sm rounded-lg px-3 sm:px-4 shadow-md shadow-primary/20"
           >
-            Resume
+            <Download size={16} aria-hidden="true" />
+            <span>Download Resume</span>
           </a>
         </div>
       </div>
