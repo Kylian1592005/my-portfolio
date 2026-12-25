@@ -19,6 +19,8 @@ const projects = [
       "TanStack Query",
       "Axios",
       "React Router",
+      "React Hook Form",
+      "Zod",
     ],
     github: "https://github.com/Kylian1592005/cinebook",
   },
@@ -28,7 +30,14 @@ const projects = [
     description:
       "A weather dashboard that lets users search for cities, check current weather conditions, save favorite cities, and view forecasts.",
     image: weatherImage,
-    technologies: ["React", "JavaScript", "Weather API", "API Integration"],
+    technologies: [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "daisyUI",
+      "Weather API",
+      "API Integration",
+    ],
     github: "https://github.com/Kylian1592005/weather-dashboard",
   },
   {
@@ -43,6 +52,7 @@ const projects = [
       "React Router",
       "Axios",
       "Tailwind CSS",
+      "daisyUI",
     ],
     github: "https://github.com/Kylian1592005/AuraShop-E-Commerce-Store",
   },
