@@ -6,6 +6,7 @@ import { ArrowUpRight, GitBranch, Mail } from "lucide-react";
 interface ContactFormValues {
   name: string;
   email: string;
+  subject: string;
   message: string;
 }
 
@@ -14,6 +15,7 @@ type SubmissionStatus = "idle" | "sending" | "success" | "error";
 const initialFormValues: ContactFormValues = {
   name: "",
   email: "",
+  subject: "",
   message: "",
 };
 
@@ -45,9 +47,10 @@ export default function Contact() {
 
     const name = formValues.name.trim();
     const email = formValues.email.trim();
+    const subject = formValues.subject.trim();
     const message = formValues.message.trim();
 
-    if (!name || !email || !message) {
+    if (!name || !email || !subject || !message) {
       setStatus("error");
       setFeedback("Please complete all required fields.");
       return;
@@ -82,6 +85,7 @@ export default function Contact() {
           from_name: name,
           from_email: email,
           reply_to: email,
+          subject,
           message,
         },
         { publicKey },
@@ -200,6 +204,26 @@ export default function Contact() {
                 onChange={(event) => updateField("email", event.target.value)}
                 className={fieldClassName}
                 placeholder="you@example.com"
+              />
+            </div>
+
+            <div>
+              <label
+                htmlFor="contact-subject"
+                className="mb-2 block text-sm font-medium text-slate-200"
+              >
+                Subject
+              </label>
+              <input
+                id="contact-subject"
+                name="subject"
+                type="text"
+                maxLength={150}
+                required
+                value={formValues.subject}
+                onChange={(event) => updateField("subject", event.target.value)}
+                className={fieldClassName}
+                placeholder="What is this about?"
               />
             </div>
 
