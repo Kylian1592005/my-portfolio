@@ -52,7 +52,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="relative overflow-hidden bg-base-100 px-6 py-24 lg:px-16"
+      className="relative overflow-hidden bg-base-200 px-6 py-24 lg:px-16"
     >
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(99,102,241,0.10),transparent_40%),radial-gradient(circle_at_80%_80%,rgba(16,185,129,0.08),transparent_40%)]" />
 
@@ -78,7 +78,7 @@ export default function Projects() {
           {projects.map((project, index) => (
             <article
               key={project.title}
-              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-base-content/10 bg-base-200/70 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-primary/40"
+              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-base-content/10 bg-base-100/80 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-primary/40"
             >
               {/* Project Image */}
               <div className="relative aspect-video overflow-hidden bg-base-300">
@@ -88,7 +88,7 @@ export default function Projects() {
                   className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                 />
 
-                <div className="absolute left-4 top-4 rounded-lg border border-base-content/10 bg-base-100/90 px-3 py-1 text-xs font-mono text-primary backdrop-blur">
+                <div className="badge badge-primary absolute left-4 top-4 border-0 px-3 py-3 font-mono backdrop-blur">
                   0{index + 1}
                 </div>
               </div>
@@ -110,7 +110,7 @@ export default function Projects() {
                   {project.technologies.map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-md border border-base-content/10 bg-base-100 px-2.5 py-1.5 text-xs font-medium text-base-content/75"
+                      className="badge badge-outline border-base-content/10 bg-base-200/70 px-2.5 py-3 text-xs font-medium text-base-content/75"
                     >
                       {tech}
                     </span>

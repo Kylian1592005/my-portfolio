@@ -79,7 +79,7 @@ export default function Hero() {
             ].map((item) => (
               <span
                 key={item}
-                className="rounded-md bg-base-100/70 border border-base-content/10 px-2.5 py-1 text-base-content/80"
+                className="badge badge-outline border-base-content/10 bg-base-100/70 px-2.5 py-3 text-base-content/80"
               >
                 {item}
               </span>

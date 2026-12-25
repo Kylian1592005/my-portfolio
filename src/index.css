@@ -1,2 +1,35 @@
 @import "tailwindcss";
-@plugin "daisyui";
+@plugin "daisyui" {
+  themes: portfolio --default;
+}
+
+@plugin "daisyui/theme" {
+  name: "portfolio";
+  default: true;
+  color-scheme: dark;
+
+  --color-base-100: #0b1020;
+  --color-base-200: #080b16;
+  --color-base-300: #151c31;
+  --color-base-content: #f1f5f9;
+  --color-primary: #818cf8;
+  --color-primary-content: #080b16;
+  --color-secondary: #34d399;
+  --color-secondary-content: #080b16;
+  --color-accent: #22d3ee;
+  --color-accent-content: #080b16;
+  --color-neutral: #1e293b;
+  --color-neutral-content: #f1f5f9;
+  --color-info: #38bdf8;
+  --color-info-content: #080b16;
+  --color-success: #34d399;
+  --color-success-content: #080b16;
+  --color-warning: #fbbf24;
+  --color-warning-content: #080b16;
+  --color-error: #fb7185;
+  --color-error-content: #080b16;
+
+  --radius-selector: 1rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1rem;
+}

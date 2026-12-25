@@ -8,7 +8,10 @@ import Skills from "./sections/Skills";
 
 export default function App() {
   return (
-    <>
+    <div
+      data-theme="portfolio"
+      className="min-h-screen bg-base-100 text-base-content"
+    >
       <Navbar />
       <Hero />
       <About />
@@ -16,6 +19,6 @@ export default function App() {
       <Skills />
       <Contact />
       <Footer />
-    </>
+    </div>
   );
 }

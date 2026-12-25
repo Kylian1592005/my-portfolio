@@ -23,7 +23,7 @@ export default function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
-            className="flex h-10 w-10 items-center justify-center rounded-xl border border-base-content/10 text-base-content/60 transition-all hover:border-primary/40 hover:text-primary"
+            className="btn btn-ghost btn-square rounded-xl border border-base-content/10 text-base-content/60 hover:border-primary/40 hover:text-primary"
           >
             <GitBranch size={19} />
           </a>
@@ -31,7 +31,7 @@ export default function Footer() {
           <a
             href="#home"
             aria-label="Back to top"
-            className="flex h-10 w-10 items-center justify-center rounded-xl border border-base-content/10 text-base-content/60 transition-all hover:border-primary/40 hover:text-primary"
+            className="btn btn-ghost btn-square rounded-xl border border-base-content/10 text-base-content/60 hover:border-primary/40 hover:text-primary"
           >
             <ArrowUp size={19} />
           </a>

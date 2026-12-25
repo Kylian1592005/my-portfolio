@@ -11,7 +11,7 @@ export default function About() {
       <div className="relative mx-auto max-w-7xl">
         {/* Section heading */}
         <div className="mb-14">
-          <p className="mb-3 font-mono text-sm font-semibold uppercase tracking-[0.2em] text-primary">
+          <p className="mb-3 font-mono text-sm text-primary">
             Get to know me
           </p>
 
@@ -31,7 +31,7 @@ export default function About() {
             <div className="rounded-2xl border border-base-content/10 bg-base-200/50 p-6 shadow-sm md:p-8">
               <div className="mb-6 flex items-center gap-3">
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 font-mono text-lg font-bold text-primary">
-                  MK
+                  NH
                 </div>
 
                 <div>

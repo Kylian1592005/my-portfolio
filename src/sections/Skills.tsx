@@ -35,7 +35,7 @@ export default function Skills() {
   return (
     <section
       id="skills"
-      className="relative overflow-hidden bg-base-200 px-6 py-24 lg:px-16"
+      className="relative overflow-hidden bg-base-100 px-6 py-24 lg:px-16"
     >
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_15%_50%,rgba(99,102,241,0.10),transparent_40%),radial-gradient(circle_at_85%_50%,rgba(16,185,129,0.08),transparent_40%)]" />
 
@@ -57,7 +57,7 @@ export default function Skills() {
           {skillGroups.map((group, index) => (
             <div
               key={group.title}
-              className="group rounded-2xl border border-base-content/10 bg-base-100/80 p-7 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:border-primary/40"
+              className="group rounded-2xl border border-base-content/10 bg-base-200/70 p-7 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:border-primary/40"
             >
               <div className="mb-6 flex items-center gap-3">
                 <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 font-mono text-primary">
@@ -74,7 +74,7 @@ export default function Skills() {
                 {group.skills.map((skill) => (
                   <span
                     key={skill}
-                    className="rounded-lg border border-base-content/10 bg-base-200 px-3 py-2 text-sm font-medium text-base-content/80 transition-colors hover:border-primary/40 hover:text-primary"
+                    className="badge badge-outline border-base-content/10 bg-base-100/70 px-3 py-3 text-sm font-medium text-base-content/80 transition-colors hover:border-primary/40 hover:text-primary"
                   >
                     {skill}
                   </span>
