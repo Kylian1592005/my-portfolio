@@ -22,7 +22,7 @@ A personal portfolio website showcasing my skills, projects, and experience as a
 - Project portfolio with GitHub links
 - Downloadable resume
 - Working contact form using EmailJS
-- Modern dark-themed UI
+- Responsive light and dark themes with a navbar lamp-style toggle
 
 ## 🎨 Design
 

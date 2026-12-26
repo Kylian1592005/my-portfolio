@@ -1,6 +1,11 @@
-import { Download } from "lucide-react";
+import { Download, LampDesk } from "lucide-react";
 
-export default function Navbar() {
+type NavbarProps = {
+  theme: "dark" | "light";
+  onToggleTheme: () => void;
+};
+
+export default function Navbar({ theme, onToggleTheme }: NavbarProps) {
   return (
     <header className="sticky top-0 z-50 border-b border-base-content/10 bg-base-100/75 backdrop-blur-md">
       <div className="navbar max-w-7xl mx-auto px-4 lg:px-10">
@@ -57,7 +62,24 @@ export default function Navbar() {
           </ul>
         </nav>
 
-        <div className="navbar-end">
+        <div className="navbar-end gap-2">
+          <button
+            type="button"
+            aria-label="Toggle light and dark mode"
+            aria-pressed={theme === "light"}
+            onClick={onToggleTheme}
+            className="btn btn-ghost btn-square rounded-xl border border-base-content/10 transition-colors hover:border-warning/50 hover:bg-warning/10"
+          >
+            <LampDesk
+              size={20}
+              aria-hidden="true"
+              className={
+                theme === "dark"
+                  ? "text-warning drop-shadow-[0_0_8px_rgba(251,191,36,0.65)]"
+                  : "text-base-content/60"
+              }
+            />
+          </button>
           <a
             href="/resume.pdf"
             download="resume.pdf"
